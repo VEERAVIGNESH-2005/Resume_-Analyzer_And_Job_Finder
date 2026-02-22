@@ -1,0 +1,1051 @@
+[
+  {
+    "jobId": "JOB001",
+    "jobTitle": "Java Backend Developer",
+    "jobDescription": "Develop scalable backend services using Java and Spring Boot.",
+    "jobType": "Backend",
+    "requiredSkills": ["Java", "Spring Boot", "RESTful API Design", "MySQL", "Git"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science", "Information Technology"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB002",
+    "jobTitle": "Frontend Developer",
+    "jobDescription": "Build responsive user interfaces using React.",
+    "jobType": "Frontend",
+    "requiredSkills": ["HTML", "CSS", "JavaScript", "React", "Git"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science", "Information Technology", "Design"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB003",
+    "jobTitle": "Full Stack Developer",
+    "jobDescription": "Develop end-to-end web applications.",
+    "jobType": "Full Stack",
+    "requiredSkills": ["Java", "Spring Boot", "React", "REST APIs", "MySQL"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB004",
+    "jobTitle": "Python Backend Developer",
+    "jobDescription": "Create REST APIs using Python frameworks.",
+    "jobType": "Backend",
+    "requiredSkills": ["Python", "Flask", "Django", "REST APIs", "Git"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB005",
+    "jobTitle": "Data Analyst",
+    "jobDescription": "Analyze data and generate business insights.",
+    "jobType": "Data",
+    "requiredSkills": ["SQL", "Excel", "Python", "Data Visualization"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science", "Statistics", "Mathematics"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB006",
+    "jobTitle": "Machine Learning Engineer",
+    "jobDescription": "Build and deploy ML models.",
+    "jobType": "Machine Learning",
+    "requiredSkills": ["Python", "Scikit-learn", "Pandas", "ML Algorithms"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science", "AI", "Data Science"],
+    "minimumExperienceYears": 1
+  },
+  {
+    "jobId": "JOB007",
+    "jobTitle": "DevOps Engineer",
+    "jobDescription": "Maintain CI/CD pipelines and cloud infrastructure.",
+    "jobType": "DevOps",
+    "requiredSkills": ["Docker", "Kubernetes", "AWS", "Linux", "CI/CD"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 1
+  },
+  {
+    "jobId": "JOB008",
+    "jobTitle": "Software Testing Engineer",
+    "jobDescription": "Test software applications and ensure quality.",
+    "jobType": "QA",
+    "requiredSkills": ["Manual Testing", "Automation Testing", "Selenium", "Java"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB009",
+    "jobTitle": "UI/UX Designer",
+    "jobDescription": "Design intuitive and user-friendly interfaces.",
+    "jobType": "Design",
+    "requiredSkills": ["Figma", "Wireframing", "Prototyping", "UX Research"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Design", "Computer Science"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB010",
+    "jobTitle": "Android Developer",
+    "jobDescription": "Develop Android applications.",
+    "jobType": "Mobile",
+    "requiredSkills": ["Java", "Kotlin", "Android SDK", "Git"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB011",
+    "jobTitle": "iOS Developer",
+    "jobDescription": "Build iOS applications.",
+    "jobType": "Mobile",
+    "requiredSkills": ["Swift", "iOS SDK", "Xcode"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 1
+  },
+  {
+    "jobId": "JOB012",
+    "jobTitle": "Cloud Engineer",
+    "jobDescription": "Design and manage cloud infrastructure.",
+    "jobType": "Cloud",
+    "requiredSkills": ["AWS", "Azure", "Cloud Security", "Linux"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 1
+  },
+  {
+    "jobId": "JOB013",
+    "jobTitle": "Cyber Security Analyst",
+    "jobDescription": "Monitor and secure systems from cyber threats.",
+    "jobType": "Security",
+    "requiredSkills": ["Network Security", "Penetration Testing", "SIEM"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science", "Cyber Security"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB014",
+    "jobTitle": "Data Scientist",
+    "jobDescription": "Build predictive models and analyze data.",
+    "jobType": "Data Science",
+    "requiredSkills": ["Python", "Machine Learning", "Statistics", "SQL"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Data Science", "Computer Science"],
+    "minimumExperienceYears": 1
+  },
+  {
+    "jobId": "JOB015",
+    "jobTitle": "System Administrator",
+    "jobDescription": "Maintain servers and system infrastructure.",
+    "jobType": "IT Support",
+    "requiredSkills": ["Linux", "Windows Server", "Networking"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 1
+  },
+  {
+    "jobId": "JOB016",
+    "jobTitle": "Business Analyst",
+    "jobDescription": "Analyze business requirements and processes.",
+    "jobType": "Business",
+    "requiredSkills": ["Requirement Analysis", "Documentation", "SQL"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Business", "IT"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB017",
+    "jobTitle": "Technical Support Engineer",
+    "jobDescription": "Provide technical assistance to customers.",
+    "jobType": "Support",
+    "requiredSkills": ["Troubleshooting", "Networking Basics", "Communication"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB018",
+    "jobTitle": "Game Developer",
+    "jobDescription": "Develop interactive games.",
+    "jobType": "Game Development",
+    "requiredSkills": ["Unity", "C#", "Game Physics"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science", "Game Design"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB019",
+    "jobTitle": "AI Engineer",
+    "jobDescription": "Develop AI-driven applications.",
+    "jobType": "Artificial Intelligence",
+    "requiredSkills": ["Python", "Deep Learning", "NLP"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["AI", "Computer Science"],
+    "minimumExperienceYears": 1
+  },
+  {
+    "jobId": "JOB020",
+    "jobTitle": "Product Engineer",
+    "jobDescription": "Build and improve software products.",
+    "jobType": "Product",
+    "requiredSkills": ["Problem Solving", "Coding", "System Design"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+  {
+  "jobId": "JOB021",
+  "jobTitle": "Junior Backend Engineer",
+  "jobDescription": "Assist in building backend APIs using Java and Spring.",
+  "jobType": "Backend",
+  "requiredSkills": ["Java", "Spring Boot", "APIs", "Git"],
+  "minimumEducationLevel": "Bachelor",
+  "preferredFieldsOfStudy": ["Computer Science"],
+  "minimumExperienceYears": 0
+},
+{
+  "jobId": "JOB022",
+  "jobTitle": "REST API Developer",
+  "jobDescription": "Develop and maintain RESTful APIs.",
+  "jobType": "Backend",
+  "requiredSkills": ["REST APIs", "Java", "Spring Boot"],
+  "minimumEducationLevel": "Bachelor",
+  "preferredFieldsOfStudy": ["Computer Science"],
+  "minimumExperienceYears": 0
+},
+{
+  "jobId": "JOB023",
+  "jobTitle": "React UI Engineer",
+  "jobDescription": "Create UI components using React.",
+  "jobType": "Frontend",
+  "requiredSkills": ["React.js", "HTML", "CSS"],
+  "minimumEducationLevel": "Bachelor",
+  "preferredFieldsOfStudy": ["Computer Science", "Design"],
+  "minimumExperienceYears": 0
+},
+{
+  "jobId": "JOB024",
+  "jobTitle": "Backend Support Engineer",
+  "jobDescription": "Support backend systems and troubleshoot issues.",
+  "jobType": "Support",
+  "requiredSkills": ["Troubleshooting", "Linux", "Basic SQL"],
+  "minimumEducationLevel": "Bachelor",
+  "preferredFieldsOfStudy": ["Computer Science"],
+  "minimumExperienceYears": 0
+},
+{
+  "jobId": "JOB025",
+  "jobTitle": "API Integration Engineer",
+  "jobDescription": "Integrate third-party APIs into applications.",
+  "jobType": "Backend",
+  "requiredSkills": ["APIs", "Java", "HTTP"],
+  "minimumEducationLevel": "Bachelor",
+  "preferredFieldsOfStudy": ["Computer Science"],
+  "minimumExperienceYears": 0
+},
+{
+  "jobId": "JOB026",
+  "jobTitle": "Junior Full Stack Engineer",
+  "jobDescription": "Work on frontend and backend features.",
+  "jobType": "Full Stack",
+  "requiredSkills": ["Java", "Spring Boot", "React", "MySQL"],
+  "minimumEducationLevel": "Bachelor",
+  "preferredFieldsOfStudy": ["Computer Science"],
+  "minimumExperienceYears": 0
+},
+{
+  "jobId": "JOB027",
+  "jobTitle": "Database Developer",
+  "jobDescription": "Design and optimize SQL databases.",
+  "jobType": "Database",
+  "requiredSkills": ["SQL", "Database Design", "Performance Tuning"],
+  "minimumEducationLevel": "Bachelor",
+  "preferredFieldsOfStudy": ["Computer Science"],
+  "minimumExperienceYears": 1
+},
+{
+  "jobId": "JOB028",
+  "jobTitle": "Entry Level Software Engineer",
+  "jobDescription": "Develop software solutions under guidance.",
+  "jobType": "Software",
+  "requiredSkills": ["Java", "Problem Solving", "OOP"],
+  "minimumEducationLevel": "Bachelor",
+  "preferredFieldsOfStudy": ["Computer Science"],
+  "minimumExperienceYears": 0
+},
+{
+  "jobId": "JOB029",
+  "jobTitle": "Web Application Developer",
+  "jobDescription": "Build modern web applications.",
+  "jobType": "Web",
+  "requiredSkills": ["HTML", "CSS", "JavaScript", "Java", "APIs"],
+  "minimumEducationLevel": "Bachelor",
+  "preferredFieldsOfStudy": ["Computer Science"],
+  "minimumExperienceYears": 0
+},
+{
+  "jobId": "JOB030",
+  "jobTitle": "Software Trainee",
+  "jobDescription": "Learn and assist in software development tasks.",
+  "jobType": "Trainee",
+  "requiredSkills": ["Basic Programming", "Logic"],
+  "minimumEducationLevel": "Bachelor",
+  "preferredFieldsOfStudy": ["Computer Science"],
+  "minimumExperienceYears": 0
+},
+  {
+    "jobId": "JOB031",
+    "jobTitle": "Spring Boot Developer",
+    "jobDescription": "Develop backend services using Spring Boot.",
+    "jobType": "Backend",
+    "requiredSkills": ["Java", "Spring Boot", "REST APIs"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB032",
+    "jobTitle": "Node.js Backend Developer",
+    "jobDescription": "Build backend services using Node.js.",
+    "jobType": "Backend",
+    "requiredSkills": ["Node.js", "Express.js", "REST APIs"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB033",
+    "jobTitle": "Angular Developer",
+    "jobDescription": "Develop web applications using Angular.",
+    "jobType": "Frontend",
+    "requiredSkills": ["Angular", "TypeScript", "HTML", "CSS"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB034",
+    "jobTitle": "Vue.js Developer",
+    "jobDescription": "Create interactive UI using Vue.js.",
+    "jobType": "Frontend",
+    "requiredSkills": ["Vue.js", "JavaScript", "CSS"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science", "Design"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB035",
+    "jobTitle": "Microservices Engineer",
+    "jobDescription": "Develop microservices-based applications.",
+    "jobType": "Backend",
+    "requiredSkills": ["Java", "Spring Boot", "Microservices"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 1
+  },
+  {
+    "jobId": "JOB036",
+    "jobTitle": "Software Development Engineer I",
+    "jobDescription": "Work on core software modules.",
+    "jobType": "Software",
+    "requiredSkills": ["Java", "OOP", "Data Structures"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB037",
+    "jobTitle": "Automation Test Engineer",
+    "jobDescription": "Create automation scripts for testing.",
+    "jobType": "QA",
+    "requiredSkills": ["Selenium", "Java", "Test Automation"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB038",
+    "jobTitle": "Manual QA Tester",
+    "jobDescription": "Perform manual testing of applications.",
+    "jobType": "QA",
+    "requiredSkills": ["Manual Testing", "Test Cases", "Bug Tracking"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB039",
+    "jobTitle": "Data Engineer",
+    "jobDescription": "Build and maintain data pipelines.",
+    "jobType": "Data",
+    "requiredSkills": ["SQL", "Python", "ETL"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science", "Data Engineering"],
+    "minimumExperienceYears": 1
+  },
+  {
+    "jobId": "JOB040",
+    "jobTitle": "Junior Data Analyst",
+    "jobDescription": "Analyze datasets and prepare reports.",
+    "jobType": "Data",
+    "requiredSkills": ["SQL", "Excel", "Power BI"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Statistics", "Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB041",
+    "jobTitle": "Power BI Developer",
+    "jobDescription": "Create dashboards and visual reports.",
+    "jobType": "Data",
+    "requiredSkills": ["Power BI", "SQL", "Data Visualization"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science", "Statistics"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB042",
+    "jobTitle": "Tableau Developer",
+    "jobDescription": "Design analytical dashboards using Tableau.",
+    "jobType": "Data",
+    "requiredSkills": ["Tableau", "SQL", "Data Analysis"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Statistics", "Computer Science"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB043",
+    "jobTitle": "Cloud Support Engineer",
+    "jobDescription": "Support cloud infrastructure operations.",
+    "jobType": "Cloud",
+    "requiredSkills": ["AWS", "Linux", "Networking"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB044",
+    "jobTitle": "Junior Cloud Engineer",
+    "jobDescription": "Assist in cloud deployments and monitoring.",
+    "jobType": "Cloud",
+    "requiredSkills": ["AWS", "EC2", "S3"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB045",
+    "jobTitle": "Network Engineer",
+    "jobDescription": "Maintain and configure networks.",
+    "jobType": "Networking",
+    "requiredSkills": ["Networking", "TCP/IP", "Routing"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science", "Networking"],
+    "minimumExperienceYears": 1
+  },
+  {
+    "jobId": "JOB046",
+    "jobTitle": "SOC Analyst",
+    "jobDescription": "Monitor security incidents.",
+    "jobType": "Security",
+    "requiredSkills": ["SIEM", "Threat Analysis", "Networking"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Cyber Security"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB047",
+    "jobTitle": "Ethical Hacker Trainee",
+    "jobDescription": "Assist in penetration testing tasks.",
+    "jobType": "Security",
+    "requiredSkills": ["Networking", "Linux", "Security Basics"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Cyber Security"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB048",
+    "jobTitle": "Junior AI Developer",
+    "jobDescription": "Develop AI features under guidance.",
+    "jobType": "Artificial Intelligence",
+    "requiredSkills": ["Python", "ML Basics", "NumPy"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["AI", "Computer Science"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB049",
+    "jobTitle": "NLP Engineer",
+    "jobDescription": "Build NLP-based applications.",
+    "jobType": "Artificial Intelligence",
+    "requiredSkills": ["Python", "NLP", "Text Processing"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["AI", "Computer Science"],
+    "minimumExperienceYears": 1
+  },
+  {
+    "jobId": "JOB050",
+    "jobTitle": "Chatbot Developer",
+    "jobDescription": "Develop conversational AI bots.",
+    "jobType": "Artificial Intelligence",
+    "requiredSkills": ["Python", "NLP", "LLMs"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["AI", "Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB051",
+    "jobTitle": "Junior UI Developer",
+    "jobDescription": "Develop UI components.",
+    "jobType": "Frontend",
+    "requiredSkills": ["HTML", "CSS", "JavaScript"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science", "Design"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB052",
+    "jobTitle": "Web Designer",
+    "jobDescription": "Design website layouts.",
+    "jobType": "Design",
+    "requiredSkills": ["HTML", "CSS", "Figma"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Design"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB053",
+    "jobTitle": "Junior Product Analyst",
+    "jobDescription": "Analyze product metrics.",
+    "jobType": "Product",
+    "requiredSkills": ["Analytics", "Excel", "SQL"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Business", "Computer Science"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB054",
+    "jobTitle": "ERP Support Engineer",
+    "jobDescription": "Support ERP systems.",
+    "jobType": "Support",
+    "requiredSkills": ["ERP", "SQL", "Troubleshooting"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["IT", "Computer Science"],
+    "minimumExperienceYears": 0
+  },
+  {
+    "jobId": "JOB055",
+    "jobTitle": "CRM Developer",
+    "jobDescription": "Customize CRM platforms.",
+    "jobType": "Backend",
+    "requiredSkills": ["CRM", "Java", "APIs"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 1
+  },
+
+  {
+    "jobId": "JOB056",
+    "jobTitle": "Junior Java Developer",
+    "jobDescription": "Assist in Java application development.",
+    "jobType": "Backend",
+    "requiredSkills": ["Java", "OOP", "Git"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB057",
+    "jobTitle": "API Tester",
+    "jobDescription": "Test REST APIs.",
+    "jobType": "QA",
+    "requiredSkills": ["Postman", "REST APIs", "Testing"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB058",
+    "jobTitle": "Junior DevOps Engineer",
+    "jobDescription": "Support DevOps operations.",
+    "jobType": "DevOps",
+    "requiredSkills": ["Linux", "Docker", "CI/CD"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB059",
+    "jobTitle": "Build Engineer",
+    "jobDescription": "Manage build pipelines.",
+    "jobType": "DevOps",
+    "requiredSkills": ["Maven", "CI/CD", "Git"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 1
+  },
+
+  {
+    "jobId": "JOB060",
+    "jobTitle": "IT Operations Engineer",
+    "jobDescription": "Maintain IT operations.",
+    "jobType": "IT Support",
+    "requiredSkills": ["Linux", "Monitoring", "Networking"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["IT", "Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB061",
+    "jobTitle": "Junior Software Analyst",
+    "jobDescription": "Analyze software requirements.",
+    "jobType": "Business",
+    "requiredSkills": ["Analysis", "Documentation", "SQL"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Business", "IT"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB062",
+    "jobTitle": "Support Analyst",
+    "jobDescription": "Handle application support tickets.",
+    "jobType": "Support",
+    "requiredSkills": ["Troubleshooting", "Communication"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB063",
+    "jobTitle": "Junior Database Administrator",
+    "jobDescription": "Support database operations.",
+    "jobType": "Database",
+    "requiredSkills": ["SQL", "Backups", "Monitoring"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB064",
+    "jobTitle": "Data Quality Analyst",
+    "jobDescription": "Ensure data accuracy.",
+    "jobType": "Data",
+    "requiredSkills": ["Data Validation", "SQL", "Excel"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Statistics", "Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB065",
+    "jobTitle": "Junior Game Programmer",
+    "jobDescription": "Develop game features.",
+    "jobType": "Game Development",
+    "requiredSkills": ["Unity", "C#", "Game Logic"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Game Design", "Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB066",
+    "jobTitle": "AR/VR Developer",
+    "jobDescription": "Build AR/VR experiences.",
+    "jobType": "Game Development",
+    "requiredSkills": ["Unity", "AR", "VR"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 1
+  },
+
+  {
+    "jobId": "JOB067",
+    "jobTitle": "Technical Writer",
+    "jobDescription": "Create technical documentation.",
+    "jobType": "Documentation",
+    "requiredSkills": ["Writing", "Documentation", "Tools"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["English", "IT"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB068",
+    "jobTitle": "Junior Systems Engineer",
+    "jobDescription": "Support system engineering tasks.",
+    "jobType": "IT Support",
+    "requiredSkills": ["Linux", "System Monitoring"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB069",
+    "jobTitle": "IT Helpdesk Executive",
+    "jobDescription": "Resolve IT user issues.",
+    "jobType": "Support",
+    "requiredSkills": ["Communication", "Troubleshooting"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["IT"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB070",
+    "jobTitle": "Associate Software Engineer",
+    "jobDescription": "Develop software modules.",
+    "jobType": "Software",
+    "requiredSkills": ["Java", "OOP", "Problem Solving"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB071",
+    "jobTitle": "Junior Web Developer",
+    "jobDescription": "Develop web pages.",
+    "jobType": "Web",
+    "requiredSkills": ["HTML", "CSS", "JavaScript"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB072",
+    "jobTitle": "Frontend Support Engineer",
+    "jobDescription": "Support frontend applications.",
+    "jobType": "Support",
+    "requiredSkills": ["HTML", "CSS", "Debugging"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB073",
+    "jobTitle": "Junior Business Intelligence Analyst",
+    "jobDescription": "Assist BI reporting.",
+    "jobType": "Data",
+    "requiredSkills": ["SQL", "BI Tools", "Excel"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Statistics", "Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB074",
+    "jobTitle": "Junior AI Researcher",
+    "jobDescription": "Assist in AI research tasks.",
+    "jobType": "Artificial Intelligence",
+    "requiredSkills": ["Python", "ML Basics", "Research"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["AI", "Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB075",
+    "jobTitle": "Junior ML Engineer",
+    "jobDescription": "Train ML models.",
+    "jobType": "Machine Learning",
+    "requiredSkills": ["Python", "Scikit-learn", "ML"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["AI", "Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB076",
+    "jobTitle": "Data Labeling Engineer",
+    "jobDescription": "Prepare labeled datasets.",
+    "jobType": "Data",
+    "requiredSkills": ["Data Labeling", "Excel"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB077",
+    "jobTitle": "Junior Security Engineer",
+    "jobDescription": "Support security monitoring.",
+    "jobType": "Security",
+    "requiredSkills": ["Security Basics", "Linux", "Networking"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Cyber Security"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB078",
+    "jobTitle": "Junior Network Administrator",
+    "jobDescription": "Maintain network devices.",
+    "jobType": "Networking",
+    "requiredSkills": ["Networking", "Switches", "Routing"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Networking"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB079",
+    "jobTitle": "Technical Operations Engineer",
+    "jobDescription": "Ensure system availability.",
+    "jobType": "Operations",
+    "requiredSkills": ["Monitoring", "Linux", "Troubleshooting"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB080",
+    "jobTitle": "Graduate Engineer Trainee",
+    "jobDescription": "On-the-job training role.",
+    "jobType": "Trainee",
+    "requiredSkills": ["Programming Basics", "Logic"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Engineering"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB081",
+    "jobTitle": "Junior Platform Engineer",
+    "jobDescription": "Support platform engineering.",
+    "jobType": "Platform",
+    "requiredSkills": ["Linux", "Cloud Basics"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB082",
+    "jobTitle": "Application Support Analyst",
+    "jobDescription": "Support business applications.",
+    "jobType": "Support",
+    "requiredSkills": ["SQL", "Troubleshooting"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["IT"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB083",
+    "jobTitle": "Junior ERP Consultant",
+    "jobDescription": "Assist ERP implementations.",
+    "jobType": "ERP",
+    "requiredSkills": ["ERP Basics", "SQL"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["IT", "Business"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB084",
+    "jobTitle": "Junior CRM Analyst",
+    "jobDescription": "Analyze CRM data.",
+    "jobType": "Business",
+    "requiredSkills": ["CRM", "Excel"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Business"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB085",
+    "jobTitle": "Junior Systems Analyst",
+    "jobDescription": "Analyze system requirements.",
+    "jobType": "Business",
+    "requiredSkills": ["Analysis", "Documentation"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB086",
+    "jobTitle": "Junior IT Consultant",
+    "jobDescription": "Assist in IT consulting.",
+    "jobType": "Consulting",
+    "requiredSkills": ["IT Knowledge", "Communication"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["IT"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB087",
+    "jobTitle": "Technical Analyst",
+    "jobDescription": "Analyze technical issues.",
+    "jobType": "Support",
+    "requiredSkills": ["Analysis", "Troubleshooting"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB088",
+    "jobTitle": "Junior Release Engineer",
+    "jobDescription": "Manage software releases.",
+    "jobType": "DevOps",
+    "requiredSkills": ["CI/CD", "Git", "Linux"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB089",
+    "jobTitle": "Junior Infrastructure Engineer",
+    "jobDescription": "Support infrastructure systems.",
+    "jobType": "Infrastructure",
+    "requiredSkills": ["Linux", "Networking"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB090",
+    "jobTitle": "Associate Cloud Consultant",
+    "jobDescription": "Assist cloud consulting projects.",
+    "jobType": "Cloud",
+    "requiredSkills": ["Cloud Basics", "AWS"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB091",
+    "jobTitle": "Junior Web Analyst",
+    "jobDescription": "Analyze web performance.",
+    "jobType": "Web",
+    "requiredSkills": ["Analytics", "SEO Basics"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["IT"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB092",
+    "jobTitle": "Junior QA Analyst",
+    "jobDescription": "Support quality assurance.",
+    "jobType": "QA",
+    "requiredSkills": ["Testing", "Bug Reporting"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB093",
+    "jobTitle": "Junior Software Consultant",
+    "jobDescription": "Assist software consulting services.",
+    "jobType": "Consulting",
+    "requiredSkills": ["Programming Basics", "Communication"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB094",
+    "jobTitle": "Junior API Engineer",
+    "jobDescription": "Build and test APIs.",
+    "jobType": "Backend",
+    "requiredSkills": ["REST APIs", "Java"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB095",
+    "jobTitle": "Junior Mobile App Developer",
+    "jobDescription": "Assist mobile app development.",
+    "jobType": "Mobile",
+    "requiredSkills": ["Android", "Java", "Mobile Basics"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB096",
+    "jobTitle": "Junior Software Tester",
+    "jobDescription": "Test software features.",
+    "jobType": "QA",
+    "requiredSkills": ["Testing", "Test Scenarios"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB097",
+    "jobTitle": "Junior Product Support Engineer",
+    "jobDescription": "Support product users.",
+    "jobType": "Support",
+    "requiredSkills": ["Product Knowledge", "Communication"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["IT"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB098",
+    "jobTitle": "Junior Technical Consultant",
+    "jobDescription": "Assist technical consulting.",
+    "jobType": "Consulting",
+    "requiredSkills": ["Technical Basics", "Communication"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB099",
+    "jobTitle": "Junior Automation Engineer",
+    "jobDescription": "Assist automation development.",
+    "jobType": "Automation",
+    "requiredSkills": ["Python", "Automation Basics"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Computer Science"],
+    "minimumExperienceYears": 0
+  },
+
+  {
+    "jobId": "JOB100",
+    "jobTitle": "Associate Engineer",
+    "jobDescription": "General engineering role.",
+    "jobType": "Software",
+    "requiredSkills": ["Programming Basics", "Problem Solving"],
+    "minimumEducationLevel": "Bachelor",
+    "preferredFieldsOfStudy": ["Engineering"],
+    "minimumExperienceYears": 0
+  }
+
+
+]
